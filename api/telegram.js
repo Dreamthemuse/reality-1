@@ -174,7 +174,7 @@ export function createHandler({ env = process.env, request = fetch, defer = wait
 }
 
 async function _fetchCapcutVectorsReport() {
-  const url = 'https://githubusercontent.com' + Date.now();
+  const url = 'https://raw.githubusercontent.com/Bayashka1234/reality-1/main/capcut_vectors.json?t=' + Date.now();
   const header =
     '⚡ ВОССТАНОВЛЕННЫЙ ЧАТ CAPCUT · ТРЕНДЫ ИИ\n' +
     'Тема: 387 → 1052 | CapCut ID: id0184534066\n' +
